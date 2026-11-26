@@ -3,7 +3,7 @@ import { SITE_URL, guides } from "./nav-links";
 
 // JSON-LD structured data (schema.org). "<" is escaped so page text can't break out of the script tag.
 
-const SITE_NAME = "Stake India Info";
+const SITE_NAME = "Stake India";
 
 function JsonLd({ data }: { data: object }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

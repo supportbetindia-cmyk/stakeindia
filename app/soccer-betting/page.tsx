@@ -4,8 +4,10 @@ import Link from "next/link";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Soccer Betting Guide: Markets, Odds & Live Soccer Explained",
-  description: "Learn about soccer betting markets, odds formats, live soccer terminology, major football competitions and online betting laws in India.",
+  title: "Soccer Betting in India - Soccer Betting on Stake India | Stake India",
+  description:
+    "Find soccer betting markets on Stake India, explore match options, compare soccer betting odds and follow top international leagues and competitions.",
+  alternates: { canonical: "/soccer-betting/" },
 };
 
 // matchday-programme condensed type, used for this page's headings only

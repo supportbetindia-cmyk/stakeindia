@@ -4,9 +4,10 @@ import { Check } from "../site-chrome";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Online Sports Betting Guide: Markets, Odds & Rules",
+  title: "Online Sports Betting India – Odds & Betting Markets | Stake India",
   description:
-    "Learn about online sports betting, markets, odds, live betting, sports, legal requirements, risks and responsible betting.",
+    "Explore online sports betting markets, compare sports betting odds and discover football, tennis, basketball and horse racing betting options on Stake India.",
+  alternates: { canonical: "/online-sports-betting/" },
 };
 
 const understanding = [

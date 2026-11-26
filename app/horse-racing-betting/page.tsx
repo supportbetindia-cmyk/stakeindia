@@ -5,9 +5,10 @@ import { Check } from "../site-chrome";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Horse Racing Betting Guide – Markets, Odds & Events | Stake India",
+  title: "Stake India Horse Racing | Horse racing betting markets",
   description:
-    "Explore horse racing betting with the Stake India guide to win, place, each way and forecast markets, odds, live betting, major racing events, rules and risks.",
+    "Explore horse racing betting markets on Stake India, view race details, compare available odds and discover betting options for upcoming horse racing events.",
+  alternates: { canonical: "/horse-racing-betting/" },
 };
 
 // racecard-style serif, used for this page's headings only

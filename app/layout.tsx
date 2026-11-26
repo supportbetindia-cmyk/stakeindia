@@ -1,6 +1,7 @@
 import { GeistSans } from "geist/font/sans";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import Script from "next/script";
 import "./globals.css";
 import SmoothScroll from "./smooth-scroll";
 import { Suspense } from "react";
@@ -22,10 +23,14 @@ const archivo = localFont({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL), // turns "/blog/x/" in canonical and share tags into full https:// addresses
-  title: "Stake India – Website, App, Login & Sports Betting",
+  title: "Stake India Sports Betting App & Live Sports Odds | Login Now",
   description:
-    "Explore Stake India website, app, login, account, sportsbook, live betting, cricket and football betting information in one place.",
+    "Explore the Stake India website, download the Stake India app, access your Stake India account and discover sportsbook features, sports and gaming options online.",
+  verification: { google: "pmK-APc0y5rcHqBFxZf1I0cV-fCjoCMq91VhyhNxbEY" }, // Google Search Console ownership tag
 };
+
+// Google Tag Manager container (Google Analytics is set up inside it). Production only, so local testing doesn't count as visits.
+const GTM_ID = "GTM-WTVZLFXV";
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
@@ -43,6 +48,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense>
           <Reveal />
         </Suspense>
+        {process.env.NODE_ENV === "production" && (
+          <>
+            {/* Google's standard GTM snippet: the "gtm.js" event is what fires "All Pages" triggers */}
+            <Script id="gtm-init" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"});`}
+            </Script>
+            <Script src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} strategy="afterInteractive" />
+          </>
+        )}
       </body>
     </html>
   );

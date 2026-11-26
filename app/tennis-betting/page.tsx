@@ -4,9 +4,10 @@ import { Check } from "../site-chrome";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Tennis Betting Guide – Markets, Odds & Rules | Stake India",
+  title: "Tennis Betting in India – Tennis betting markets | Stake India",
   description:
-    "Explore tennis betting markets, odds, live betting, match betting, Grand Slam tournaments, rules and risks with the Stake India tennis betting guide.",
+    "Discover tennis betting on Stake India with match schedules, player matchups, competitive odds and betting markets covering major international tennis tournaments.",
+  alternates: { canonical: "/tennis-betting/" },
 };
 
 const intro = [

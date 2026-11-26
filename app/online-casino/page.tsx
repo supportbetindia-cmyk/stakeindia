@@ -6,9 +6,10 @@ import Toc from "./toc";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Online Casino Guide: Games & How They Work",
+  title: "Stake India Casino – Online Games, Features & Platform Guide",
   description:
-    "Learn about online casino games, roulette, blackjack, baccarat, live casino formats, game rules, mobile access and important platform features.",
+    "Explore online casino games on Stake India, discover available game categories, learn about platform features and find useful information about its casino offerings.",
+  alternates: { canonical: "/online-casino/" },
 };
 
 type Term = { name: string; text: string };

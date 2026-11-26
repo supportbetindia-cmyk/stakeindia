@@ -7,6 +7,7 @@ export const metadata: Metadata = {
   title: "About Stake India – Platform, Services & Information",
   description:
     "Learn about Stake India, its platform, services, features and user information, with details on availability, requirements and responsible use.",
+  alternates: { canonical: "/about-stake-india/" },
 };
 
 type Topic = { id: string; title: string; body: string[] };

@@ -4,9 +4,10 @@ import { Check, n } from "../site-chrome";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Basketball Betting Guide – Markets, Odds & NBA | Stake India",
+  title: "Stake India Basketball – Game Odds, Markets & Match Action",
   description:
-    "Learn how basketball betting works with the Stake India guide to basketball betting markets, odds, spreads, totals, live betting, NBA betting, rules and risks.",
+    "Follow basketball matchups on Stake India, explore game-specific betting markets, check available odds and discover action from leading basketball leagues.",
+  alternates: { canonical: "/basketball-betting/" },
 };
 
 const intro = [

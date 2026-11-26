@@ -1,9 +1,12 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import HeroVisual from "./hero-visual";
 import { Body, Check, Eyebrow, H2, n } from "./site-chrome";
-import { metadata } from "./layout";
+import { metadata as siteMetadata } from "./layout";
 import { PageSchema } from "./schema";
+
+export const metadata: Metadata = { ...siteMetadata, alternates: { canonical: "/" } };
 
 type Topic = { id: string; title: string; body: string[] };
 
@@ -184,18 +187,18 @@ export default function Home() {
 
         <div className="mx-auto max-w-7xl px-6 pb-9">
           <nav className="cricket-categories lux-in" style={{ animationDelay: "320ms" }} aria-label="Explore gaming guides">
-            {/* Category portraits are transparent PNGs in public/categories/. */}
+            {/* Category portraits: 480px WebP files in public/categories/ (made from the -woman.png originals). */}
             {[
-              ["Sports Betting", "Betting guides & markets", "/online-sports-betting/", "sports-betting"],
-              ["Live Casino", "Real dealers, real action", "/online-casino/#live-casino", "live-casino"],
-              ["Slots", "Explore the reels", "/online-casino/#slot-games", "slots"],
-              ["Table Games", "Discover the classics", "/online-casino/#casino-games", "table-games"],
-              ["Instant Games", "Crash, Mines & more", "/online-casino/", "instant-games"],
-              ["Horse Racing", "Get closer to the action", "/horse-racing-betting/", "horse-racing"],
-            ].map(([title, detail, href, art]) => (
+              ["Sports Betting", "Betting guides & markets", "/online-sports-betting/", "sports-betting", "Model in a black and blue cricket kit holding a cricket bat"],
+              ["Live Casino", "Real dealers, real action", "/online-casino/#live-casino", "live-casino", "Live casino dealer in a black suit showing a hand of aces"],
+              ["Slots", "Explore the reels", "/online-casino/#slot-games", "slots", "Model in a blue blazer presenting a 777 slot machine reel"],
+              ["Table Games", "Discover the classics", "/online-casino/#casino-games", "table-games", "Croupier in a black waistcoat holding playing cards"],
+              ["Instant Games", "Crash, Mines & more", "/online-casino/", "instant-games", "Gamer in a black and blue jacket holding a game controller"],
+              ["Horse Racing", "Get closer to the action", "/horse-racing-betting/", "horse-racing", "Jockey in black and blue racing silks holding a riding crop"],
+            ].map(([title, detail, href, art, alt]) => (
               <Link key={title} href={href} className="cricket-category">
                 <span className="cricket-category-art" aria-hidden="true">
-                  <Image src={`/categories/${art}-woman.png`} alt="" fill sizes="(min-width: 1024px) 200px, 45vw" />
+                  <Image src={`/categories/${art}-woman.webp`} alt={alt} fill sizes="(min-width: 1024px) 200px, 45vw" />
                 </span>
                 <span className="cricket-category-copy"><strong>{title}</strong><span>{detail}</span></span>
                 <span className="cricket-category-arrow" aria-hidden="true">→</span>

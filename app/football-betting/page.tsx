@@ -5,9 +5,10 @@ import { FlapBoard, ReadingProgress } from "./widgets";
 import { PageSchema } from "../schema";
 
 export const metadata: Metadata = {
-  title: "Football Betting Guide – Markets, Odds & Rules | Stake India",
+  title: "Football Betting in India – Odds & Markets | Stake India",
   description:
-    "Explore football betting markets, odds, live betting, match betting, rules and risks with the Stake India football betting guide.",
+    "Discover football betting on Stake India, explore upcoming matches, compare football betting odds and browse diverse markets across major football leagues.",
+  alternates: { canonical: "/football-betting/" },
 };
 
 const intro = [
