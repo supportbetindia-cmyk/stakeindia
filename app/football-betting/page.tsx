@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Check } from "../site-chrome";
 import { FlapBoard, ReadingProgress } from "./widgets";
 import { PageSchema } from "../schema";
+import { Faq } from "../faq";
 
 export const metadata: Metadata = {
   title: "Football Betting in India – Odds & Markets | Stake India",
@@ -595,26 +596,8 @@ export default function FootballBettingPage() {
         </div>
       </section>
 
-      {/* FAQ — two-column accordion */}
-      <section className="mx-auto max-w-7xl px-6 py-12">
-        <div data-reveal="flip">
-          <Heading label="FAQ">Frequently Asked Questions</Heading>
-        </div>
-        <div className="mt-8 grid items-start gap-3 md:grid-cols-2">
-          {faqs.map(([q, a], i) => (
-            <details key={q} data-reveal="flip" className="group rounded-xl border border-line bg-panel open:border-brand open:shadow-lg open:shadow-brand/10">
-              <summary className="flex cursor-pointer list-none items-start gap-3 p-5 font-semibold text-fg transition hover:text-accent">
-                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-navy text-xs font-bold text-white transition group-open:bg-brand">
-                  {i + 1}
-                </span>
-                <span className="flex-1 pt-0.5">{q}</span>
-                <span className="pt-0.5 text-accent transition group-open:rotate-180">⌄</span>
-              </summary>
-              <p className="px-5 pb-5 pl-[3.75rem] text-[15px] leading-relaxed text-ink">{a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+      {/* FAQ */}
+      <Faq faqs={faqs} title={<>Frequently Asked <span className="text-accent">Questions</span></>} />
 
       {/* Final thoughts — full time */}
       <section className="bg-soft">

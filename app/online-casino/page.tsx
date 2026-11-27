@@ -4,6 +4,7 @@ import { Check } from "../site-chrome";
 import RouletteWheel from "./roulette-wheel";
 import Toc from "./toc";
 import { PageSchema } from "../schema";
+import { FaqList } from "../faq";
 
 export const metadata: Metadata = {
   title: "Stake India Casino – Online Games, Features & Platform Guide",
@@ -600,18 +601,7 @@ export default function OnlineCasinoPage() {
             <div data-reveal="up">
               <Heading no="13">Frequently Asked Questions</Heading>
             </div>
-            <div className="mt-6 divide-y divide-line overflow-hidden rounded-2xl border border-line">
-              {faqs.map(([q, a], i) => (
-                <details key={q} data-reveal="up" className="group bg-panel open:bg-soft">
-                  <summary className="flex cursor-pointer list-none items-center gap-4 px-5 py-4 font-semibold text-fg transition hover:text-accent">
-                    <span className="font-display text-sm font-extrabold text-accent">Q{i + 1}</span>
-                    <span className="flex-1">{q}</span>
-                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-line text-accent transition group-open:rotate-45">+</span>
-                  </summary>
-                  <p className="px-5 pb-5 pl-[3.6rem] text-[15px] leading-relaxed text-ink">{a}</p>
-                </details>
-              ))}
-            </div>
+            <FaqList faqs={faqs} className="mt-6" />
           </section>
 
           {/* Final thoughts */}

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check } from "../site-chrome";
 import { PageSchema } from "../schema";
+import { Faq } from "../faq";
 
 export const metadata: Metadata = {
   title: "Tennis Betting in India – Tennis betting markets | Stake India",
@@ -618,25 +619,8 @@ export default function TennisBettingPage() {
         </p>
       </section>
 
-      {/* FAQ — open question / answer table */}
-      <section className="bg-soft border-y border-line">
-        <div className="mx-auto max-w-7xl px-6 py-12">
-          <div data-reveal="tilt">
-            <Heading set="Tie-break">Frequently Asked Questions</Heading>
-          </div>
-          <dl className="mt-8 divide-y divide-line overflow-hidden rounded-2xl border border-line bg-panel">
-            {faqs.map(([q, a]) => (
-              <div key={q} data-reveal="tilt" className="grid gap-2 p-5 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] md:gap-8">
-                <dt className="flex items-start gap-3 font-display text-lg font-bold leading-snug text-fg">
-                  <Ball className="mt-1 h-4 w-4" />
-                  {q}
-                </dt>
-                <dd className="text-[15px] leading-relaxed text-ink">{a}</dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </section>
+      {/* FAQ */}
+      <Faq faqs={faqs} className="border-y border-line bg-soft" title={<>Frequently Asked <span className="text-accent">Questions</span></>} />
 
       {/* Final thoughts */}
       <section className="mx-auto max-w-4xl px-6 py-12 text-center">

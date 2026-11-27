@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
 import { PageSchema } from "../schema";
+import { Faq } from "../faq";
 
 export const metadata: Metadata = {
   title: "Soccer Betting in India - Soccer Betting on Stake India | Stake India",
@@ -571,22 +572,8 @@ export default function SoccerBettingPage() {
         </ul>
       </section>
 
-      {/* FAQ — question / answer as a conversation */}
-      <section className="bg-soft">
-        <div className="mx-auto max-w-4xl px-6 py-12">
-          <div data-reveal="swing" className="text-center">
-            <Heading min="90'">Frequently Asked Questions</Heading>
-          </div>
-          <div className="mt-8 space-y-5">
-            {faqs.map(([q, a]) => (
-              <div key={q} data-reveal="swing" className="space-y-2">
-                <h3 className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-sm bg-brand px-5 py-3 font-semibold text-white">{q}</h3>
-                <p className="w-fit max-w-[85%] rounded-2xl rounded-bl-sm bg-panel px-5 py-3 leading-relaxed text-ink">{a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* FAQ */}
+      <Faq faqs={faqs} className="bg-soft" title={<>Frequently Asked <span className="text-accent">Questions</span></>} />
 
       {/* Final thoughts */}
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-12 lg:grid-cols-12 lg:items-center">

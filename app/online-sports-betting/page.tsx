@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check } from "../site-chrome";
 import { PageSchema } from "../schema";
+import { Faq } from "../faq";
 
 export const metadata: Metadata = {
   title: "Online Sports Betting India – Odds & Betting Markets | Stake India",
@@ -551,21 +552,8 @@ export default function OnlineSportsBettingPage() {
         </div>
       </section>
 
-      {/* FAQ — open answer cards */}
-      <section id="faq" className="mx-auto max-w-7xl px-6 py-12">
-        <div data-reveal="zoom">
-          <Title kicker="FAQ">Frequently Asked Questions</Title>
-        </div>
-        <div className="m-scroll mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-          {faqs.map(([q, a], i) => (
-            <div key={q} data-reveal="zoom" className="card card-hover p-6">
-              <span className="font-display text-sm font-extrabold italic text-accent">Q{two(i)}</span>
-              <h3 className="mt-2 font-display text-lg font-bold leading-snug text-fg">{q}</h3>
-              <p className="mt-2 text-[15px] leading-relaxed text-ink">{a}</p>
-            </div>
-          ))}
-        </div>
-      </section>
+      {/* FAQ */}
+      <Faq faqs={faqs} title={<>Frequently Asked <span className="text-accent">Questions</span></>} />
 
       {/* Final thoughts */}
       <section className="bg-soft">

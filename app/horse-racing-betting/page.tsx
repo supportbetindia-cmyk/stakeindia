@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import Link from "next/link";
 import { Check } from "../site-chrome";
 import { PageSchema } from "../schema";
+import { Faq } from "../faq";
 
 export const metadata: Metadata = {
   title: "Stake India Horse Racing | Horse racing betting markets",
@@ -856,26 +857,8 @@ export default function HorseRacingBettingPage() {
         </p>
       </section>
 
-      {/* FAQ — all answers open, two columns */}
-      <section id="faq" className="bg-soft">
-        <div className="mx-auto max-w-7xl px-6 py-12">
-          <div data-reveal="sweep" className="flex flex-wrap items-end justify-between gap-4">
-            <Heading>Frequently Asked Questions About Horse Racing Betting</Heading>
-            <span className="rounded-full bg-panel px-3 py-1 font-mono text-xs font-bold text-accent">{faqs.length} questions</span>
-          </div>
-          <div className="mt-8 gap-4 md:columns-2">
-            {faqs.map(([q, a], i) => (
-              <div key={q} data-reveal="sweep" className="mb-4 break-inside-avoid rounded-xl bg-panel p-5">
-                <div className="flex items-start gap-3">
-                  <Cloth i={i} className="h-7 w-7 text-xs" />
-                  <h3 className={`${playfair.className} text-lg font-bold leading-snug text-fg`}>{q}</h3>
-                </div>
-                <p className="mt-3 leading-relaxed text-ink">{a}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+      {/* FAQ */}
+      <Faq faqs={faqs} className="bg-soft" title={<>Frequently Asked Questions About <span className="text-accent">Horse Racing Betting</span></>} />
 
       {/* Final thoughts */}
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-12 lg:grid-cols-12">

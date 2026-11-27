@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Check, n } from "../site-chrome";
 import { PageSchema } from "../schema";
+import { Faq } from "../faq";
 
 export const metadata: Metadata = {
   title: "Stake India Basketball – Game Odds, Markets & Match Action",
@@ -834,32 +835,8 @@ export default function BasketballBettingPage() {
         </div>
       </section>
 
-      {/* FAQ — sticky heading, accordion */}
-      <section id="faq" className="mx-auto grid max-w-7xl gap-10 px-6 py-12 lg:grid-cols-12">
-        <div data-reveal="drop" className="lg:col-span-4">
-          <div className="lg:sticky lg:top-24">
-            <Heading q="OT">Frequently Asked Questions About Basketball Betting</Heading>
-            <p className="mt-4 font-mono text-sm font-bold text-accent">{faqs.length} questions</p>
-          </div>
-        </div>
-        <div className="space-y-2 lg:col-span-8">
-          {faqs.map(([q, a], i) => (
-            <details key={q} data-reveal="drop" className="group card open:border-brand/60">
-              <summary className="flex cursor-pointer list-none items-center gap-4 p-4 sm:px-5">
-                <span className="font-mono text-xs font-bold text-accent">{n(i)}</span>
-                <span className="flex-1 font-semibold text-fg">{q}</span>
-                <span
-                  className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-navy text-lg leading-none text-white transition group-open:rotate-45 group-open:bg-brand"
-                  aria-hidden="true"
-                >
-                  +
-                </span>
-              </summary>
-              <p className="px-4 pb-5 pl-[3.25rem] leading-relaxed text-ink sm:px-5 sm:pl-[3.6rem]">{a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+      {/* FAQ */}
+      <Faq faqs={faqs} title={<>Frequently Asked Questions About <span className="text-accent">Basketball Betting</span></>} />
 
       {/* Final thoughts */}
       <section className="bg-soft">

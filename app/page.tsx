@@ -5,6 +5,7 @@ import HeroVisual from "./hero-visual";
 import { Body, Check, Eyebrow, H2, n } from "./site-chrome";
 import { metadata as siteMetadata } from "./layout";
 import { PageSchema } from "./schema";
+import { Faq } from "./faq";
 
 export const metadata: Metadata = { ...siteMetadata, alternates: { canonical: "/" } };
 
@@ -362,27 +363,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section id="faq" className="mx-auto grid max-w-7xl gap-8 px-6 py-12 lg:grid-cols-12">
-        <div data-reveal="left" className="lg:col-span-4">
-          <div className="lg:sticky lg:top-24">
-            <Eyebrow>FAQ</Eyebrow>
-            <H2>
-              Frequently Asked Questions About <span className="text-accent">Stake India</span>
-            </H2>
-          </div>
-        </div>
-        <div className="space-y-2 lg:col-span-8">
-          {faqs.map(([q, a], i) => (
-            <details key={q} data-reveal={side(i)} className="group card open:border-brand/50">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-6 px-5 py-4 font-semibold text-fg transition hover:text-accent">
-                {q}
-                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-md bg-soft text-lg leading-none text-accent transition group-open:rotate-45">+</span>
-              </summary>
-              <p className="px-5 pb-5 text-[15px] leading-relaxed text-ink">{a}</p>
-            </details>
-          ))}
-        </div>
-      </section>
+      <Faq faqs={faqs} title={<>Frequently Asked Questions About <span className="text-accent">Stake India</span></>} />
 
       {/* Explore */}
       <section id="explore" className="bg-brand">
