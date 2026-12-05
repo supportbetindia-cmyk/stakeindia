@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Check } from "../site-chrome";
-import RouletteWheel from "./roulette-wheel";
-import Toc from "./toc";
-import { PageSchema } from "../schema";
-import { FaqList } from "../faq";
+import { Check } from "@/components/ui/check";
+import RouletteWheel from "./_components/roulette-wheel";
+import Toc from "./_components/toc";
+import { PageSchema } from "@/components/seo/schema";
+import { FaqList } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
   title: "Stake India Casino – Online Games, Features & Platform Guide",

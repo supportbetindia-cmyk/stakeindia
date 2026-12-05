@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Check, Eyebrow, H2, n } from "../site-chrome";
-import { PageSchema } from "../schema";
-import { Faq } from "../faq";
+import { Check } from "@/components/ui/check";
+import { Eyebrow, H2 } from "@/components/ui/typography";
+import { n } from "@/lib/format";
+import { PageSchema } from "@/components/seo/schema";
+import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
   title: "About Stake India – Platform, Services & Information",

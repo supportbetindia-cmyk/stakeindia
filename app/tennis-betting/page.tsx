@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Check } from "../site-chrome";
-import { PageSchema } from "../schema";
-import { Faq } from "../faq";
+import { Check } from "@/components/ui/check";
+import { PageSchema } from "@/components/seo/schema";
+import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
   title: "Tennis Betting in India – Tennis betting markets | Stake India",

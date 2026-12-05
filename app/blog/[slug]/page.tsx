@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { guides } from "@/app/nav-links";
-import { BlogPostSchema } from "@/app/schema";
-import { formatDate, getPost, getPublishedPosts, readingMinutes } from "@/lib/posts";
+import { guides } from "@/config/site";
+import { BlogPostSchema } from "@/components/seo/schema";
+import { formatDate, getPost, getPublishedPosts, readingMinutes } from "@/lib/posts/queries";
 import { mediaUrl } from "@/lib/storage-url";
 
 // Build every published post ahead of time. Posts published later are built on their first visit, then cached.

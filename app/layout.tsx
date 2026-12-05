@@ -2,16 +2,16 @@ import { GeistSans } from "geist/font/sans";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Script from "next/script";
-import "./globals.css";
-import SmoothScroll from "./smooth-scroll";
 import { Suspense } from "react";
-import Reveal from "./reveal";
-import { SITE_URL } from "./nav-links";
-import { SiteSchema } from "./schema";
-import { SiteFooter, SiteHeader } from "./site-chrome";
+import { SiteFooter } from "@/components/layout/site-footer";
+import { SiteHeader } from "@/components/layout/site-header";
+import Reveal from "@/components/motion/reveal";
+import SmoothScroll from "@/components/motion/smooth-scroll";
+import { SiteSchema } from "@/components/seo/schema";
+import { GOOGLE_SITE_VERIFICATION, GTM_ID, SITE_URL } from "@/config/site";
+import "./globals.css";
 
-// Fonts ship with the code (npm packages) instead of being downloaded from Google during the build:
-// builds don't depend on Google, and it avoids a Turbopack bug with some Google font URLs on build servers.
+
 const archivo = localFont({
   src: [
     // one variable file per style covers every weight (we use 600–800); italic is for the sports page headings
@@ -26,19 +26,14 @@ export const metadata: Metadata = {
   title: "Stake India Sports Betting App & Live Sports Odds | Login Now",
   description:
     "Explore the Stake India website, download the Stake India app, access your Stake India account and discover sportsbook features, sports and gaming options online.",
-  verification: { google: "pmK-APc0y5rcHqBFxZf1I0cV-fCjoCMq91VhyhNxbEY" }, // Google Search Console ownership tag
+  verification: { google: GOOGLE_SITE_VERIFICATION },
 };
 
-// Google Tag Manager container (Google Analytics is set up inside it). Production only, so local testing doesn't count as visits.
-const GTM_ID = "GTM-WTVZLFXV";
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html
-      lang="en"
-      className={`${GeistSans.variable} ${archivo.variable} h-full antialiased`}
-    >
-      {/* extensions inject attributes into <body>; don't flag those as hydration errors */}
+    <html lang="en" className={`${GeistSans.variable} ${archivo.variable} h-full antialiased`}>
+    
       <body className="min-h-full flex flex-col" suppressHydrationWarning>
         <SiteSchema />
         <SmoothScroll />
@@ -48,9 +43,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Suspense>
           <Reveal />
         </Suspense>
+      
         {process.env.NODE_ENV === "production" && (
           <>
-            {/* Google's standard GTM snippet: the "gtm.js" event is what fires "All Pages" triggers */}
             <Script id="gtm-init" strategy="afterInteractive">
               {`window.dataLayer=window.dataLayer||[];window.dataLayer.push({"gtm.start":Date.now(),event:"gtm.js"});`}
             </Script>

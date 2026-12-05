@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Check } from "../site-chrome";
-import { FlapBoard, ReadingProgress } from "./widgets";
-import { PageSchema } from "../schema";
-import { Faq } from "../faq";
+import { Check } from "@/components/ui/check";
+import { FlapBoard, ReadingProgress } from "./_components/widgets";
+import { PageSchema } from "@/components/seo/schema";
+import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
   title: "Football Betting in India – Odds & Markets | Stake India",

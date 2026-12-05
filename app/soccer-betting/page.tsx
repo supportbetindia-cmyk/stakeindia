@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
-import { PageSchema } from "../schema";
-import { Faq } from "../faq";
+import { PageSchema } from "@/components/seo/schema";
+import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = {
   title: "Soccer Betting in India - Soccer Betting on Stake India | Stake India",

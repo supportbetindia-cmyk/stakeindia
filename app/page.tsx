@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import HeroVisual from "./hero-visual";
-import { Body, Check, Eyebrow, H2, n } from "./site-chrome";
+import HeroVisual from "./_components/hero-visual";
+import { Body, Eyebrow, H2 } from "@/components/ui/typography";
+import { Check } from "@/components/ui/check";
+import { n } from "@/lib/format";
 import { metadata as siteMetadata } from "./layout";
-import { PageSchema } from "./schema";
-import { Faq } from "./faq";
+import { PageSchema } from "@/components/seo/schema";
+import { Faq } from "@/components/sections/faq";
 
 export const metadata: Metadata = { ...siteMetadata, alternates: { canonical: "/" } };
 

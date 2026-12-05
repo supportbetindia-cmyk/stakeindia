@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { mediaUrl } from "@/lib/storage-url";
-import { formatDate, getPublishedPosts } from "@/lib/posts";
+import { formatDate, getPublishedPosts } from "@/lib/posts/queries";
 
 export const metadata: Metadata = {
   title: "Blog – Betting Guides, Tips & News | Stake India",

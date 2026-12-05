@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
-import { getPublishedPosts } from "@/lib/posts";
-import { SITE_URL, guides } from "./nav-links";
+import { getPublishedPosts } from "@/lib/posts/queries";
+import { SITE_URL, guides } from "@/config/site";
 
 // Every page in the site menu, plus every published blog post that isn't hidden from Google.
 // Cached like the blog itself, so it updates when you save a post.
