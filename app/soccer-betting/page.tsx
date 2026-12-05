@@ -298,15 +298,7 @@ export default function SoccerBettingPage() {
       <section className="border-b border-line bg-navy">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <nav aria-label="Breadcrumb" className="rise text-xs font-medium text-ink">
-              <Link href="/" className="transition hover:text-accent">
-                Home
-              </Link>
-              <span className="mx-2 text-ink/40" aria-hidden="true">
-                /
-              </span>
-              <span className="text-fg">Soccer Betting</span>
-            </nav>
+           
             <h1
               className={`${barlow.className} rise mt-5 text-6xl font-extrabold uppercase leading-[0.9] text-fg sm:text-7xl lg:text-8xl`}
               style={{ animationDelay: "80ms" }}
