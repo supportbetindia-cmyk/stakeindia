@@ -461,15 +461,7 @@ export default function HorseRacingBettingPage() {
         <div className="mx-auto max-w-7xl px-6 pb-10 pt-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-7">
-              <nav aria-label="Breadcrumb" className="rise text-xs font-medium text-ink">
-                <Link href="/" className="transition hover:text-accent">
-                  Home
-                </Link>
-                <span className="mx-2 text-ink/40" aria-hidden="true">
-                  /
-                </span>
-                <span className="text-fg">Horse Racing Betting</span>
-              </nav>
+             
               <h1
                 className={`${playfair.className} rise mt-5 text-5xl font-extrabold leading-[1] tracking-[-0.015em] text-fg sm:text-6xl lg:text-7xl`}
                 style={{ animationDelay: "80ms" }}

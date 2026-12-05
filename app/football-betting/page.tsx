@@ -277,13 +277,7 @@ export default function FootballBettingPage() {
 
         <div className="relative mx-auto grid max-w-7xl items-center gap-10 px-6 pb-8 pt-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <nav aria-label="Breadcrumb" className="rise text-xs font-medium text-white/60">
-              <Link href="/" className="transition hover:text-white">
-                Home
-              </Link>
-              <span className="mx-2 text-white/30">/</span>
-              <span className="text-white">Football Betting</span>
-            </nav>
+            
             <h1
               className="rise mt-5 font-display text-5xl font-extrabold leading-[0.95] tracking-[-0.045em] sm:text-6xl lg:text-7xl"
               style={{ animationDelay: "80ms" }}

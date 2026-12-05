@@ -315,13 +315,7 @@ export default function OnlineCasinoPage() {
         <div className="pointer-events-none absolute -right-40 top-0 h-[36rem] w-[36rem] rounded-full bg-brand/25 blur-[140px]" />
         <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-6 pb-8 pt-10 lg:grid-cols-12">
           <div className="lg:col-span-7">
-            <nav aria-label="Breadcrumb" className="rise text-xs font-medium text-white/60">
-              <Link href="/" className="transition hover:text-white">
-                Home
-              </Link>
-              <span className="mx-2 text-white/30">/</span>
-              <span className="text-white">Online Casino</span>
-            </nav>
+            
             <p
               className="rise mt-5 inline-flex items-center gap-2 rounded-full border border-white/20 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-[#9cbcff]"
               style={{ animationDelay: "60ms" }}

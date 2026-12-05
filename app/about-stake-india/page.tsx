@@ -139,13 +139,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden border-b border-line">
         <div className="relative mx-auto grid max-w-7xl gap-8 px-6 py-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
-            <nav aria-label="Breadcrumb" className="rise text-xs font-medium text-ink">
-              <Link href="/" className="transition hover:text-accent">
-                Home
-              </Link>
-              <span className="mx-2 text-ink/50">/</span>
-              <span className="text-fg">About Us</span>
-            </nav>
+            
             <div className="rise mt-5" style={{ animationDelay: "60ms" }}>
               <Eyebrow>About Us</Eyebrow>
             </div>

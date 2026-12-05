@@ -242,13 +242,7 @@ export default function OnlineSportsBettingPage() {
       <section className="bg-soft relative overflow-hidden text-white">
         <div className="relative mx-auto grid max-w-7xl items-center gap-8 px-6 py-10 lg:grid-cols-12">
           <div className="lg:col-span-6">
-            <nav aria-label="Breadcrumb" className="rise text-xs font-medium text-white/70">
-              <Link href="/" className="transition hover:text-white">
-                Home
-              </Link>
-              <span className="mx-2 text-white/40">/</span>
-              <span className="text-white">Online Sports Betting</span>
-            </nav>
+           
             <p className="rise mt-5 inline-block -skew-x-12 bg-brand px-3 py-1 text-xs font-extrabold uppercase tracking-[0.18em] text-white" style={{ animationDelay: "60ms" }}>
               <span className="inline-block skew-x-12">Online Sports Betting on Stake India</span>
             </p>
