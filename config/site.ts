@@ -26,6 +26,6 @@ export const guides = [
 
 
 export const headerActions = [
-  ["Log In", "/#login"],
-  ["Registration", "/#account"],
+  ["Log In", "https://www.betindia.bet/"],
+  ["Registration", "https://www.betindia.bet/"],
 ];
